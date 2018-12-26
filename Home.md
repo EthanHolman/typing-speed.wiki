@@ -1,4 +1,7 @@
 ## Welcome to the typing-speed wiki!
 
 ### Stuff to work on still:
-* Fix bug where if you stop typing at any point, the WPM is never re-calculated (IE, start with 75wpm at 30 seconds left, that'll be your final score)
+* Refactor word loading into its own service?
+* Blank lines should be displayed full height (so the height of the word prompter doesn't change over time)
+* Rename "speed test" to "typing test"
+* Add routing to directly navigate to typing tests
